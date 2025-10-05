@@ -1,0 +1,5 @@
+Total: 505
+Product: 348621975000
+Average: 84.16666666666667
+Highest: Eve (95)
+Lowest: Charlie (75)
